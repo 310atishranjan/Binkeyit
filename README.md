@@ -1,4 +1,8 @@
-# React + Vite
+# Next.js Migration Notes
+
+- Scripts changed to Next (`npm run dev`, `build`, `start`).
+- Tailwind content globs include `./app/**/*`.
+- Next `app` directory will host routes. Existing React pages will be mounted via a compatibility layer temporarily.
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 

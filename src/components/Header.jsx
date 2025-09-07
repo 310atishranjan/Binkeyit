@@ -1,3 +1,4 @@
+"use client";
 import React, { useEffect, useState } from 'react'
 import logo from '../assets/logo.png'
 import Search from './Search'

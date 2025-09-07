@@ -1,9 +1,8 @@
 import React from 'react'
 import UserMenu from '../components/UserMenu'
-import { Outlet } from 'react-router-dom'
 import { useSelector } from 'react-redux'
 
-const Dashboard = () => {
+const Dashboard = ({children}) => {
   const user = useSelector(state => state.user)
 
   console.log("user dashboard",user)
@@ -18,7 +17,7 @@ const Dashboard = () => {
 
                 {/**right for content */}
                 <div className='bg-white min-h-[75vh] '>
-                    <Outlet/>
+                    {children}
                 </div>
         </div>
     </section>
